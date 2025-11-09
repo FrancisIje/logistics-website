@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftPort - Logistics & Delivery</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root" class="min-h-screen overflow-x-hidden" style="font-family: 'DM Sans', sans-serif; background-color: #080808; color: #FFFFFF;">
+        
+        <!-- Navigation -->
+        <nav class="fixed top-0 left-0 right-0 z-50" style="background-color: rgba(8, 8, 8, 0.8); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(67, 67, 67, 0.3);">
+            <div class="max-w-7xl mx-auto px-6 py-4">
+                <div class="flex items-center justify-between">
+                    <h1 class="text-2xl font-bold" style="font-family: 'Outfit', sans-serif; color: #FFFFFF;">
+                        SwiftPort
+                    </h1>
+                    
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex items-center space-x-8">
+                        <button class="nav-link" onclick="scrollToSection('home')" style="color: #FFFFFF;">
+                            Home
+                        </button>
+                        <button class="nav-link" onclick="scrollToSection('about')" style="color: #FFFFFF;">
+                            About
+                        </button>
+                        <button class="nav-link" onclick="scrollToSection('features')" style="color: #FFFFFF;">
+                            Features
+                        </button>
+                        <button class="nav-link" onclick="" style="color: #FFFFFF;">
+                            Support
+                        </button>
+                        
+                    </div>
+                    
+                    <button class="cta-button" onclick="scrollToSection('cta')" style="background-color: #434343; color: #FFFFFF; box-shadow: 0 4px 15px rgba(67, 67, 67, 0.4);">
+                            Get Started
+                        </button>
+                </div>
+                
+                <!-- Mobile Menu -->
+                <div id="mobileMenu" class="md:hidden mt-4 pb-4 space-y-4 hidden">
+                    <button class="nav-link block hover:opacity-70 transition-opacity" onclick="scrollToSection('home')" style="color: #FFFFFF;">
+                        Home
+                    </button>
+                    <button class="nav-link block hover:opacity-70 transition-opacity" onclick="scrollToSection('about')" style="color: #FFFFFF;">
+                        About
+                    </button>
+                    <button class="nav-link block hover:opacity-70 transition-opacity" onclick="scrollToSection('features')" style="color: #FFFFFF;">
+                        Features
+                    </button>
+                    <button class="block px-6 py-2 rounded-full text-left" onclick="scrollToSection('cta')" style="background-color: #434343; color: #FFFFFF;">
+                        Get Started
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center px-6 lg:px-12 xl:px-20 pt-20">
+            <div class="aurora-background"></div>
+            
+            <!-- Hero Grid Container -->
+            <div class="hero-grid-container">
+                <!-- Main Content (Left) -->
+                <div class="hero-content-wrapper">
+                    <div class="hero-content">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight" style="font-family: 'Outfit', sans-serif; color: #FFFFFF; text-shadow: 0 0 40px rgba(255, 255, 255, 0.1);">
+                            Scale your delivery operations without hiring more riders
+                        </h1>
+                        <p class="text-xl md:text-2xl mb-8 leading-relaxed" style="color: #FFFFFF; opacity: 0.9;">
+                            One dashboard to track orders, dispatch drivers, and keep customers informed.
+                        </p>
+                        <button class="cta-button-large" onclick="scrollToSection('cta')" style="background-color: #434343; color: #FFFFFF; box-shadow: 0 8px 30px rgba(67, 67, 67, 0.5);">
+                            Get started for free
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Floating Circles (Right) -->
+                <div class="floating-circles-container"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="relative px-6 py-32">
+            <div class="aurora-background"></div>
+            <div class="max-w-6xl mx-auto">
+                <div class="about-grid">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6" style="font-family: 'Outfit', sans-serif; color: #FFFFFF;">
+                        Move goods smarter, faster, and without friction
+                    </h2>
+                    <p class="text-lg leading-relaxed" style="color: #FFFFFF; opacity: 0.9;">
+                        SwiftPort Logistics is a modern delivery and fulfillment network built to help businesses ship products across cities with speed and transparency. We combine real-time tracking, optimized routes, and intelligent dispatching to reduce delivery costs and improve customer experience.
+                    </p>
+                </div>
+                <div class="about-card" style="background-color: rgba(67, 67, 67, 0.3); border: 1px solid rgba(67, 67, 67, 0.5); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);">
+                    <h3 class="text-2xl font-bold mb-4" style="font-family: 'Outfit', sans-serif; color: #FFFFFF;">
+                        We help businesses
+                    </h3>
+                    <ul class="space-y-3" style="color: #FFFFFF;">
+                        <li class="flex items-start">
+                            <span class="mr-2">→</span>
+                            <span>Deliver faster</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">→</span>
+                            <span>Manage less</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="mr-2">→</span>
+                            <span>Scale efficiently</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Features Section -->
+        <section id="features" class="relative px-6 py-32" style="background-color: #080808;">
+            <div class="aurora-background"></div>
+            <div class="max-w-6xl mx-auto relative z-10">
+                <h2 class="features-title" style="font-family: 'Outfit', sans-serif; color: #FFFFFF;">
+                    What we do
+                </h2>
+                
+                <div class="features-grid" id="featuresGrid">
+                    <!-- Features will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="cta" class="relative px-6 py-32 text-center">
+            <div class="aurora-background"></div>
+            <div class="max-w-3xl mx-auto relative z-10 cta-content">
+                <h2 class="text-5xl font-bold mb-6" style="font-family: 'Outfit', sans-serif; color: #FFFFFF; text-shadow: 0 0 40px rgba(255, 255, 255, 0.1);">
+                    Ready to transform your delivery operations?
+                </h2>
+                <p class="text-xl mb-10" style="color: #FFFFFF; opacity: 0.9;">
+                    Join businesses already shipping smarter with SwiftPort
+                </p>
+                <button class="cta-button-large" style="background-color: #434343; color: #FFFFFF; box-shadow: 0 8px 30px rgba(67, 67, 67, 0.5);">
+                    Start shipping today
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="px-6 py-12" style="border-top: 1px solid rgba(67, 67, 67, 0.3);">
+            <div class="max-w-6xl mx-auto text-center">
+                <p class="text-2xl font-bold mb-2" style="font-family: 'Outfit', sans-serif; color: #FFFFFF;">
+                    SwiftPort Logistics
+                </p>
+                <p style="color: #FFFFFF; opacity: 0.8;">
+                    Move goods smarter, faster, and without friction.
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
